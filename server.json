@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.drugsapi/mcp",
+  "title": "DrugsAPI",
+  "description": "Drug products, labels, barcodes and drug-drug interaction checks from medicine regulator data.",
+  "version": "1.0.0",
+  "websiteUrl": "https://drugsapi.com/mcp",
+  "repository": {
+    "url": "https://github.com/drugsapi/drugsapi-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.drugsapi.com/mcp",
+      "headers": [
+        {
+          "name": "X-Api-Key",
+          "description": "Your DrugsAPI API key. Optional: clients can sign in with OAuth instead.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

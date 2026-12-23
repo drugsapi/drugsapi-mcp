@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "drugsapi": {
+      "type": "http",
+      "url": "https://mcp.drugsapi.com/mcp",
+      "headers": { "X-Api-Key": "YOUR_API_KEY" }
+    }
+  }
+}
